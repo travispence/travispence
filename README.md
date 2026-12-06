@@ -8,8 +8,26 @@ I build web products, offline Android apps, and interactive maps. My consulting 
 
 ## Selected projects
 
+### Senderos and Buses Cuenca
+
 - **[Senderos](https://travispence.com/apps/senderos-cuenca/)** — A native Android hiking atlas for Cuenca and Cajas. Bundled topographic maps, 3D terrain, elevation profiles, and GPX imports work offline.
 - **[Buses Cuenca](https://travispence.com/apps/buses-cuenca/)** — An offline Android transit guide for looking up Cuenca’s bus lines, stops, and directions.
+
+![Senderos showing trails and lakes on a 3D terrain map of Cajas](images/senderos.webp) ![Buses Cuenca showing line 12 on the city map and the two directions riders can select](images/buses-cuenca.webp)
+
+### Cajas Expedition
+
+A browser-based 3D exploration of Ecuador’s páramo where you can hike, fly as a condor, and record wildlife in a field notebook. [Play](https://travispence.github.io/cajas-expedition/) · [Code](https://github.com/travispence/cajas-expedition)
+
+![A condor flies above the Upper Mamamag outlet in Cajas Expedition, with flight controls on screen](images/cajas-expedition.webp)
+
+### Trail Running Ecuador
+
+A race calendar for Ecuador with registration information, a province map, and race results. [Browse the calendar](https://trailrunningecuador.com/races/calendar/)
+
+![Trail Running Ecuador’s Spanish-language race calendar with filters, race listings, and a province map](images/trail-running-ecuador.webp)
+
+### More projects
+
 - **[In Cuenca Ecuador](https://incuencaecuador.com/)** — A bilingual web guide that brings together transit maps, Cajas walking routes, parish guides, and a local reference library.
-- **Cajas Expedition** — A browser-based 3D exploration of Ecuador’s páramo where you can hike, fly as a condor, and record wildlife in a field notebook. [Play](https://travispence.github.io/cajas-expedition/) · [Code](https://github.com/travispence/cajas-expedition)
 - **Taller del Páramo** — Interactive field studies that show how observations of plants, wildlife, and terrain inform the models and scenes in Cajas Expedition. [Explore the workshop](https://travispence.github.io/taller-del-paramo/) · [Code](https://github.com/travispence/taller-del-paramo)
