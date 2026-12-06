@@ -13,7 +13,7 @@ I build web products, offline Android apps, and interactive maps. My consulting 
 - **[Senderos](https://travispence.com/apps/senderos-cuenca/)** — A native Android hiking atlas for Cuenca and Cajas. Bundled topographic maps, 3D terrain, elevation profiles, and GPX imports work offline.
 - **[Buses Cuenca](https://travispence.com/apps/buses-cuenca/)** — An offline Android transit guide for looking up Cuenca’s bus lines, stops, and directions.
 
-![Senderos showing trails and lakes on a 3D terrain map of Cajas](images/senderos.webp) ![Buses Cuenca showing line 12 on the city map and the two directions riders can select](images/buses-cuenca.webp)
+![Senderos showing the Toreadora hiking loop and surrounding lakes in 3D](images/senderos.webp) ![Buses Cuenca showing Line 12 toward Quinta Chica and its 49-stop count on a dark map](images/buses-cuenca.webp)
 
 ### Cajas Expedition
 
