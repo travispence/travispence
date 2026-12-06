@@ -15,6 +15,26 @@ I build web products, offline Android apps, and interactive maps. My consulting 
 
 ![Senderos showing the Toreadora hiking loop and surrounding lakes in 3D](images/senderos-toreadora.webp) ![Buses Cuenca showing Line 12 toward Quinta Chica and its 49-stop count on a dark map](images/buses-cuenca-line-12.webp)
 
+<details>
+<summary>Watch Senderos · Offline imagery and 3D terrain</summary>
+
+See the installed imagery, find Gualaceo, and explore the valley in 2D and 3D. [Full-resolution MP4](walkthroughs/senderos-gualaceo.mp4?raw=true)
+
+![Senderos walkthrough showing the installed imagery, a search for Gualaceo, and the satellite map in 2D and 3D](walkthroughs/senderos-gualaceo.webp)
+
+Satellite imagery © ESA WorldCover project 2021. Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. [Imagery source and licence](https://esa-worldcover.org/en/data-access)
+
+</details>
+
+<details>
+<summary>Watch Buses Cuenca · Line 12 and its stops</summary>
+
+Find Line 12, choose the direction toward Quinta Chica, and see which lines serve Plaza de Baños. [Full-resolution MP4](walkthroughs/buses-cuenca-line-12.mp4?raw=true)
+
+![Buses Cuenca walkthrough showing the Line 12 search, directions, ordered stops, and the lines that serve Plaza de Baños](walkthroughs/buses-cuenca-line-12.webp)
+
+</details>
+
 ### Cajas Expedition
 
 A browser-based 3D exploration of Ecuador’s páramo where you can hike, fly as a condor, and record wildlife in a field notebook. [Play](https://travispence.github.io/cajas-expedition/) · [Code](https://github.com/travispence/cajas-expedition)
